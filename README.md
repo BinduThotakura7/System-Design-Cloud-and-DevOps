@@ -1,49 +1,15 @@
-# 11-system-design
+# system-design-cloud-devops
 
-[Repository home](../README.md)
+Learning workspace. Study the numbered phases and topics in order. Create source files and tests beside the relevant topic only when working on it. No empty practice directories are pre-created.
 
-Follow these topics from top to bottom. Check off a topic after practice and verification.
+## Study sequence
 
-- [ ] [01. OOP design](11-system-design/01-oop-design/README.md)
-- [ ] [02. SOLID](11-system-design/02-solid/README.md)
-- [ ] [03. DRY KISS YAGNI](11-system-design/03-dry-kiss-yagni/README.md)
-- [ ] [04. UML class diagrams](11-system-design/04-uml-class-diagrams/README.md)
-- [ ] [05. Sequence diagrams](11-system-design/05-sequence-diagrams/README.md)
-- [ ] [06. Singleton](11-system-design/06-singleton/README.md)
-- [ ] [07. Factory](11-system-design/07-factory/README.md)
-- [ ] [08. Builder](11-system-design/08-builder/README.md)
-- [ ] [09. Adapter](11-system-design/09-adapter/README.md)
-- [ ] [10. Strategy](11-system-design/10-strategy/README.md)
-- [ ] [11. Observer](11-system-design/11-observer/README.md)
-- [ ] [12. Decorator](11-system-design/12-decorator/README.md)
-- [ ] [13. State](11-system-design/13-state/README.md)
-- [ ] [14. Repository service patterns](11-system-design/14-repository-service-patterns/README.md)
-- [ ] [15. Hexagonal architecture](11-system-design/15-hexagonal-architecture/README.md)
-- [ ] [16. DDD](11-system-design/16-ddd/README.md)
-- [ ] [17. Requirements](11-system-design/17-requirements/README.md)
-- [ ] [18. Capacity estimation](11-system-design/18-capacity-estimation/README.md)
-- [ ] [19. Latency throughput](11-system-design/19-latency-throughput/README.md)
-- [ ] [20. Scaling](11-system-design/20-scaling/README.md)
-- [ ] [21. Load balancing](11-system-design/21-load-balancing/README.md)
-- [ ] [22. Reverse proxies](11-system-design/22-reverse-proxies/README.md)
-- [ ] [23. CDN](11-system-design/23-cdn/README.md)
-- [ ] [24. Cache invalidation](11-system-design/24-cache-invalidation/README.md)
-- [ ] [25. Replication](11-system-design/25-replication/README.md)
-- [ ] [26. Sharding](11-system-design/26-sharding/README.md)
-- [ ] [27. CAP](11-system-design/27-cap/README.md)
-- [ ] [28. Consistency](11-system-design/28-consistency/README.md)
-- [ ] [29. Consistent hashing](11-system-design/29-consistent-hashing/README.md)
-- [ ] [30. Queues pub sub](11-system-design/30-queues-pub-sub/README.md)
-- [ ] [31. Rate limiting](11-system-design/31-rate-limiting/README.md)
-- [ ] [32. Idempotency](11-system-design/32-idempotency/README.md)
-- [ ] [33. Resilience](11-system-design/33-resilience/README.md)
-- [ ] [34. API versioning](11-system-design/34-api-versioning/README.md)
-- [ ] [35. Multi tenancy](11-system-design/35-multi-tenancy/README.md)
-- [ ] [36. Disaster recovery](11-system-design/36-disaster-recovery/README.md)
-- [ ] [37. URL shortener design](11-system-design/37-url-shortener-design/README.md)
-- [ ] [38. Notification design](11-system-design/38-notification-design/README.md)
-- [ ] [39. Messaging design](11-system-design/39-messaging-design/README.md)
-- [ ] [40. File storage design](11-system-design/40-file-storage-design/README.md)
-- [ ] [41. Payment design](11-system-design/41-payment-design/README.md)
-- [ ] [42. Search design](11-system-design/42-search-design/README.md)
-- [ ] [43. RAG design](11-system-design/43-rag-design/README.md)
+- [ ] [11-system-design](11-system-design/README.md) — 43 topics
+- [ ] [12-microservices](12-microservices/README.md) — 18 topics
+- [ ] [13-cloud-devops](13-cloud-devops/README.md) — 48 topics
+
+## Workflow
+
+Learn → practice → test → implement in ResolveAI when relevant → commit.
+
+Use the master roadmap in `zero-to-ai-software-engineer` to track cross-repository progress.
